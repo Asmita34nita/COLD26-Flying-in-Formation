@@ -17,7 +17,12 @@ H = np.array([[-0.5, -0.5],
 # Communication graphs as edge lists, e.g. "name": [(0, 1), (1, 2)].
 # Team 1 (task C5): add every connected graph you found in P1.
 GRAPHS = {
-    # "name": [(i, j), ...],
+    "line":     [(0, 1), (1, 2), (2, 3)],
+    "star":     [(0, 1), (0, 2), (0, 3)],
+    "paw":      [(0, 1), (1, 2), (2, 3), (1, 3)],
+    "ring":     [(0, 1), (1, 2), (2, 3), (3, 0)],
+    "diamond":  [(0, 1), (1, 2), (2, 3), (3, 0), (0, 2)],
+    "complete": list(itertools.combinations(range(N), 2)),
 }
 
 
